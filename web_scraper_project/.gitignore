@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+env/
+
+# Environment
+.env
+*.env
+
+# Data files (keep structure, ignore content)
+data/csv/*.csv
+data/json/*.json
+data/parquet/*.parquet
+data/*.db
+
+# Logs
+logs/*.log
+logs/*.zip
+
+# Selenium
+chromedriver
+geckodriver
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Docker
+docker/volumes/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS
+.DS_Store
+Thumbs.db
